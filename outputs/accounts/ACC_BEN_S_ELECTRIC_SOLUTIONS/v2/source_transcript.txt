@@ -1,0 +1,458 @@
+# Transcript: audio1975518882.m4a
+# Transcribed: 2026-03-04T14:31:21.994450+00:00
+# Model: whisper-base
+# Language: en
+
+[00:00:00.000 -> 00:00:11.000]  Just give me a second, we'll let Ben in.
+[00:00:11.000 -> 00:00:18.000]  Okay, so now we can change his name to, hopefully going forward now we can put Clara's
+[00:00:18.000 -> 00:00:25.000]  display pictures. I'll be helpful Clara support. I'm changing your name and
+[00:00:25.000 -> 00:00:39.000]  Okay, cool. I'll let him in. Yes, the good. All right.
+[00:00:39.000 -> 00:00:46.000]  Letting him in in three to one and Ben is in waste weed. God, I'm out of it.
+[00:00:46.000 -> 00:00:57.000]  He's in. Hey, Ben, good afternoon.
+[00:00:57.000 -> 00:01:03.000]  Oh, wait, no, hey, hi, good afternoon. Hey, Ben, how are you?
+[00:01:03.000 -> 00:01:10.000]  Very well. Thank you so much for asking. Very, really excited to kick things off for you.
+[00:01:10.000 -> 00:01:16.000]  Yeah, I mean, how have things been since the last time we spoke? Good, busy.
+[00:01:16.000 -> 00:01:25.000]  Busy. That's good. It's been fun. Yeah, I just signed the, the doc you signed.
+[00:01:25.000 -> 00:01:31.000]  Oh, okay. You look like it said like a 12 month term and I think we were talking about three months to start.
+[00:01:31.000 -> 00:01:38.000]  Correct. So what it means there is that after the three months, if you decide to continue, which I'm sure you will,
+[00:01:38.000 -> 00:01:45.000]  the price will stay the same. So that's what that 12 month term men means. So you'll be good.
+[00:01:45.000 -> 00:01:49.000]  Perfect. It just helps you with the cost increase. Yeah. So if signed the doc you signed.
+[00:01:49.000 -> 00:01:54.000]  Yeah. Awesome. I think I'll be getting a notification on the billing team and I think the card that you probably,
+[00:01:54.000 -> 00:01:58.000]  the details that you shared with me that also might be in process of getting executed.
+[00:01:58.000 -> 00:02:04.000]  So I think we're good. But all that aside, I just want to introduce the, the new phase that you can probably see on your screen.
+[00:02:04.000 -> 00:02:08.000]  That's Paven. Hey, Ben.
+[00:02:08.000 -> 00:02:18.000]  I wanted to get somebody who, I mean, who understands things in and out and turns out Paven's the one who started the whole journey of
+[00:02:18.000 -> 00:02:25.000]  Clara answers. So he's somebody who's very deeply knitted into this program, this solution. So he'll match your pace,
+[00:02:25.000 -> 00:02:30.000]  understand your expectations and of course, married and then present the solution to you.
+[00:02:30.000 -> 00:02:36.000]  So he's going to be a dedicated point of contact. But if there's, if any case, if at any point there has to be more people involved,
+[00:02:36.000 -> 00:02:39.000]  we'll of course notify you and then we'll do other people in as well.
+[00:02:39.000 -> 00:02:46.000]  Okay. So that's how to let Paven take over and yeah, we'll kick things off.
+[00:02:46.000 -> 00:02:51.000]  Yeah. Thank you so much, Bharat. And yeah, Bharat is my hype man.
+[00:02:51.000 -> 00:02:53.000]  Yeah, perfect.
+[00:02:53.000 -> 00:02:57.000]  With all the intro. But yeah, I mean, super excited to get you started.
+[00:02:57.000 -> 00:03:04.000]  Ben, got all the context of your business or you're trying to solve with, you know, the first solution here that is, you know,
+[00:03:04.000 -> 00:03:10.000]  AI for answering for your business, got all the context from Bharat in the way you guys operate today.
+[00:03:10.000 -> 00:03:17.000]  With that information, we already have the, you know, base variant of the agent configured.
+[00:03:17.000 -> 00:03:24.000]  Just one, just couple of details, you know, some detail that I wanted to clarify so that we can complete that configuration
+[00:03:24.000 -> 00:03:29.000]  and make the agent available for your testing today itself, right? That'll be the target.
+[00:03:29.000 -> 00:03:37.000]  The way the process would look like as well is we'll share the number on which the agent will be available and the dashboard as well.
+[00:03:37.000 -> 00:03:43.000]  So that you know, you can run some test calls, see how the agent is responding all that you, after this call,
+[00:03:43.000 -> 00:03:48.000]  it's share that details with you by making those final configuration.
+[00:03:48.000 -> 00:03:58.000]  And then post that we can probably set up another call for Friday if you have some time because you get this one day to really test and you know,
+[00:03:58.000 -> 00:04:01.000]  run some test calls, see if you'd want anything changed.
+[00:04:01.000 -> 00:04:09.000]  And then, you know, we could probably, you know, have the agent take life calls this weekend, right?
+[00:04:09.000 -> 00:04:10.000]  Okay.
+[00:04:10.000 -> 00:04:25.000]  So firstly to, I mean, get an understanding, we'll divide the conversation into during officers and after hours just to get the behavior that we'd want to have for the agent.
+[00:04:25.000 -> 00:04:32.000]  So for during officers, then is it only you who takes all the incoming calls from customers or is there anyone else as well?
+[00:04:32.000 -> 00:04:34.000]  No, right now it's just me.
+[00:04:34.000 -> 00:04:35.000]  Yeah.
+[00:04:35.000 -> 00:04:42.000]  So we have, we have some steady, like contractors and they have the phone numbers for some of my team.
+[00:04:42.000 -> 00:04:45.000]  So they can talk directly and offer the guys in the field.
+[00:04:45.000 -> 00:04:54.000]  But generally, like what I need this for is the, the new clients, the small jobs, the service calls, people that call every day that we don't have a
+[00:04:54.000 -> 00:04:55.000]  ready working relationship with.
+[00:04:55.000 -> 00:04:58.000]  So, but anyways, yeah, it's me that takes those calls.
+[00:04:58.000 -> 00:04:59.000]  Oh, okay.
+[00:04:59.000 -> 00:05:00.000]  Makes sense.
+[00:05:00.000 -> 00:05:06.000]  And then, so when Clara will be set up, the way it'll be set up is your main business line today.
+[00:05:06.000 -> 00:05:10.000]  By default, the forwarding will be set up from there to Clara.
+[00:05:10.000 -> 00:05:18.000]  So, you know, we can start off with, so what I understand from birth is you only have one number and that is your personal number, that is your business line.
+[00:05:18.000 -> 00:05:23.000]  I think that is, do you do you buy any chance happen to have a second number?
+[00:05:23.000 -> 00:05:24.000]  I do.
+[00:05:24.000 -> 00:05:26.000]  I've got a, I was actually thinking about this a while ago.
+[00:05:26.000 -> 00:05:31.000]  So I actually have another phone with the phone line that I'm going to use for personal.
+[00:05:31.000 -> 00:05:32.000]  Oh, it's perfect.
+[00:05:32.000 -> 00:05:36.000]  Yeah, I just have to get it going and tell all my contacts, my new number.
+[00:05:36.000 -> 00:05:37.000]  Perfect.
+[00:05:37.000 -> 00:05:38.000]  Yeah.
+[00:05:38.000 -> 00:05:43.000]  So, yeah, I was going to say, like, can I turn until I get that done?
+[00:05:43.000 -> 00:05:47.000]  Am I able to turn Clara off and on as needed kind of thing or?
+[00:05:47.000 -> 00:05:48.000]  Yes.
+[00:05:48.000 -> 00:05:55.000]  So the way, then we can, the way we can set it up is, you know, on your phone, how do you use a iOS device?
+[00:05:55.000 -> 00:05:57.000]  Like an Apple device or an Android?
+[00:05:57.000 -> 00:05:58.000]  Android.
+[00:05:58.000 -> 00:05:59.000]  Perfect.
+[00:05:59.000 -> 00:06:14.000]  That makes it even easier because you can really set some, you know, the way we can start off is on your phone, you can set up the call forwarding in a way where if you do not answer the call or if you decline the call, then we can forward the calls to Clara.
+[00:06:14.000 -> 00:06:20.000]  So in that way, in that way, we can start off like that until you have the second number up and running.
+[00:06:20.000 -> 00:06:26.000]  Once the second number is up, then, you know, we can have Clara be the first point of contact.
+[00:06:26.000 -> 00:06:33.000]  And then if someone wants to talk to you or, you know, then, then we can transfer it to the second number.
+[00:06:33.000 -> 00:06:35.000]  Oh, I was actually going to ask that today.
+[00:06:35.000 -> 00:06:39.000]  So Clara can transfer if somebody really needs to talk to me, Clara can transfer that call.
+[00:06:39.000 -> 00:06:40.000]  Yes.
+[00:06:40.000 -> 00:06:42.000]  That's where that's where we need that second number.
+[00:06:42.000 -> 00:06:43.000]  That's where.
+[00:06:43.000 -> 00:06:44.000]  Oh, gotcha.
+[00:06:44.000 -> 00:06:45.000]  Okay.
+[00:06:45.000 -> 00:06:46.000]  Yep.
+[00:06:46.000 -> 00:06:47.000]  So that is possible.
+[00:06:47.000 -> 00:06:48.000]  Cool.
+[00:06:48.000 -> 00:06:52.000]  So when the second number is up and running, probably that is one number that I'll need from you.
+[00:06:52.000 -> 00:06:57.000]  You can just send my, I'll send the details of the agent on the email so you can reply to that.
+[00:06:57.000 -> 00:07:00.000]  I'll include these pointers as well so that can.
+[00:07:00.000 -> 00:07:02.000]  So for officers, that is one.
+[00:07:02.000 -> 00:07:10.000]  And then for anyone who's calling to probably schedule an appointment or is inquiring about a quote.
+[00:07:10.000 -> 00:07:18.000]  Do you have any minimum, like a visit fee that you charge if you have to ever give out an essay?
+[00:07:18.000 -> 00:07:21.000]  Yeah, our structure is set up like for service calls.
+[00:07:21.000 -> 00:07:25.000]  We do have a service call fee, which is $115.
+[00:07:25.000 -> 00:07:28.000]  That's a call out, which is what gets us to the job site.
+[00:07:28.000 -> 00:07:33.000]  And then our hourly charge is in half our increments after that.
+[00:07:33.000 -> 00:07:38.000]  At the average $90 an hour for a residential.
+[00:07:38.000 -> 00:07:41.000]  Okay, 98 or 90.
+[00:07:41.000 -> 00:07:42.000]  98.
+[00:07:42.000 -> 00:07:43.000]  Okay.
+[00:07:43.000 -> 00:07:44.000]  Perfect.
+[00:07:44.000 -> 00:07:48.000]  For hour, which for half hour is going to be, of course, 40.
+[00:07:48.000 -> 00:07:49.000]  Nine.
+[00:07:49.000 -> 00:07:50.000]  Yeah.
+[00:07:50.000 -> 00:07:51.000]  Cool.
+[00:07:51.000 -> 00:07:53.000]  And then for the initial 115.
+[00:07:53.000 -> 00:07:59.000]  So for that, do you have a, like does that cover for the first one or two hours or anything like that?
+[00:07:59.000 -> 00:08:02.000]  Well, that's just the call out to get to site.
+[00:08:02.000 -> 00:08:03.000]  Okay.
+[00:08:03.000 -> 00:08:04.000]  And then.
+[00:08:04.000 -> 00:08:05.000]  Okay.
+[00:08:05.000 -> 00:08:10.000]  So basically it's $150 for the first half hour or.
+[00:08:10.000 -> 00:08:11.000]  Oh, okay.
+[00:08:11.000 -> 00:08:12.000]  Yeah.
+[00:08:12.000 -> 00:08:13.000]  That's what it.
+[00:08:13.000 -> 00:08:14.000]  Okay.
+[00:08:14.000 -> 00:08:16.000]  For the first, first half hour, it's the initial call out.
+[00:08:16.000 -> 00:08:18.000]  And then every afternoon increments from there.
+[00:08:18.000 -> 00:08:19.000]  Perfect.
+[00:08:19.000 -> 00:08:21.000]  So because and do you want.
+[00:08:21.000 -> 00:08:28.000]  Clara to mention that on the call or shall we start off with not mentioning and you want to take that.
+[00:08:28.000 -> 00:08:31.000]  Subjectively based on because some calls you.
+[00:08:31.000 -> 00:08:39.000]  And most of the time, I've definitely learned that people need to know about that before we, before we book the job.
+[00:08:39.000 -> 00:08:44.000]  So when people ask, I do want Clara to be able to mention that.
+[00:08:44.000 -> 00:08:49.000]  Only if they want to clarify, we'll mention, but we'll not make it a point to mention.
+[00:08:49.000 -> 00:08:50.000]  I think so.
+[00:08:50.000 -> 00:08:51.000]  Yeah.
+[00:08:51.000 -> 00:08:53.000]  I mean, I guess Clara is actually speaks better than I do.
+[00:08:53.000 -> 00:08:54.000]  Sorry.
+[00:08:54.000 -> 00:08:56.000]  I'm trying to mute my phone right now.
+[00:08:56.000 -> 00:09:00.000]  I've got a whole bunch of notifications coming in here.
+[00:09:00.000 -> 00:09:02.000]  I double book myself.
+[00:09:02.000 -> 00:09:08.000]  I actually have a flat tire and I've got a mobile tire repair guy right now.
+[00:09:08.000 -> 00:09:09.000]  Excuse me.
+[00:09:09.000 -> 00:09:10.000]  One quick second.
+[00:09:10.000 -> 00:09:11.000]  He's just outside my door.
+[00:09:11.000 -> 00:09:12.000]  Sorry guys.
+[00:09:12.000 -> 00:09:13.000]  Yes.
+[00:10:00.000 -> 00:10:03.000]  Sorry guys. I just got to pay this guy.
+[00:10:03.000 -> 00:10:04.000]  You're back.
+[00:10:30.000 -> 00:10:31.000]  Thank you.
+[00:11:00.000 -> 00:11:03.000]  You
+[00:11:30.000 -> 00:11:33.000]  You
+[00:12:00.000 -> 00:12:20.000]  Sorry guys.
+[00:12:20.000 -> 00:12:21.000]  Sorry, sorry.
+[00:12:21.000 -> 00:12:23.000]  No problem.
+[00:12:23.000 -> 00:12:24.000]  Good.
+[00:12:24.000 -> 00:12:25.000]  Yeah.
+[00:12:25.000 -> 00:12:26.000]  Yeah.
+[00:12:26.000 -> 00:12:27.000]  Are you doing that?
+[00:12:27.000 -> 00:12:28.000]  Sorry, sorry.
+[00:12:28.000 -> 00:12:29.000]  Sorry.
+[00:12:29.000 -> 00:12:30.000]  No problem at all.
+[00:12:30.000 -> 00:12:31.000]  No problem at all.
+[00:12:31.000 -> 00:12:42.000]  So we're talking about service call fee and we'll only include, you know, we'll not make it a point to mention it on all call, but you know, we'll have.
+[00:12:42.000 -> 00:12:43.000]  Yeah, we'll have that information.
+[00:12:43.000 -> 00:12:50.000]  Yeah, when people ask for if there is a minimum fee or anything on each of right.
+[00:12:50.000 -> 00:12:51.000]  Cool.
+[00:12:51.000 -> 00:12:56.000]  And then for everything else, I think everything else is clear from the website already.
+[00:12:56.000 -> 00:12:59.000]  So we'll start off there, but you know, we can.
+[00:12:59.000 -> 00:13:02.000]  Any day as the calls come in, you know, we can make changes.
+[00:13:02.000 -> 00:13:04.000]  It's not like where you're injured in that way.
+[00:13:04.000 -> 00:13:13.000]  So if you want to include some policies or, you know, if you don't want a specific type of calls handled a little differently, all of that we can.
+[00:13:13.000 -> 00:13:16.000]  Take it up when as and when they pop up.
+[00:13:16.000 -> 00:13:17.000]  Okay.
+[00:13:17.000 -> 00:13:18.000]  So there's one.
+[00:13:18.000 -> 00:13:22.000]  The other one is so we can send out a notification whenever there's a new call.
+[00:13:22.000 -> 00:13:30.000]  So do you have a preferred email address and a phone number so that we can have the email in the SMS and.
+[00:13:30.000 -> 00:13:32.000]  Yeah, let me just think here.
+[00:13:32.000 -> 00:13:38.000]  Probably the best one info at Ben's electric solutions team.com.
+[00:13:38.000 -> 00:13:39.000]  Okay.
+[00:13:39.000 -> 00:13:44.000]  So just so that I don't get the spelling wrong here will be possible to drop that in the chat.
+[00:13:44.000 -> 00:13:46.000]  Yeah, sure.
+[00:13:46.000 -> 00:13:52.000]  Basically the same as if you have my email address, it's the same info instead of Ben.
+[00:13:52.000 -> 00:13:53.000]  Yeah.
+[00:13:53.000 -> 00:13:56.000]  But I will write it down for you.
+[00:13:56.000 -> 00:13:57.000]  Yeah.
+[00:13:57.000 -> 00:14:00.000]  I'll get that from there.
+[00:14:00.000 -> 00:14:03.000]  We'll end the number on which you'd.
+[00:14:03.000 -> 00:14:09.000]  So the main line that you're using will use the same number to send the SMS.
+[00:14:09.000 -> 00:14:11.000]  Uh, the same number to send which sir.
+[00:14:11.000 -> 00:14:15.000]  So we'll send the post call like whenever there is a new call from the customer, you'll get an SMS as well saying.
+[00:14:15.000 -> 00:14:16.000]  Oh, yeah.
+[00:14:16.000 -> 00:14:19.000]  Yeah, actually, I was going to ask about that too.
+[00:14:19.000 -> 00:14:22.000]  If it affects text messages or not, but probably not.
+[00:14:22.000 -> 00:14:23.000]  Oh, okay.
+[00:14:23.000 -> 00:14:24.000]  Okay.
+[00:14:24.000 -> 00:14:28.000]  So we'll have both the email and text message set up on that number.
+[00:14:28.000 -> 00:14:29.000]  Okay.
+[00:14:29.000 -> 00:14:30.000]  Perfect.
+[00:14:30.000 -> 00:14:35.000]  And so, um, yeah, if people are text messaging me on this phone, that's not going to get it.
+[00:14:35.000 -> 00:14:38.000]  I'll get those text messages right away.
+[00:14:38.000 -> 00:14:44.000]  So your phone, your phone, the main line will be working fine on like only the incoming calls are getting.
+[00:14:44.000 -> 00:14:47.000]  Forwarded to Clara, but everything.
+[00:14:47.000 -> 00:14:50.000]  The call you can make outbound calls using your number.
+[00:14:50.000 -> 00:14:51.000]  You can text back and forth.
+[00:14:51.000 -> 00:14:53.000]  All of that is still.
+[00:14:53.000 -> 00:14:55.000]  You know, pretty much the same.
+[00:14:55.000 -> 00:14:56.000]  Perfect.
+[00:14:56.000 -> 00:14:57.000]  Exactly.
+[00:14:57.000 -> 00:15:04.000]  So that is with the officers, but coming to after hours been.
+[00:15:04.000 -> 00:15:08.000]  Do you do any kind of dispatch for after hours?
+[00:15:08.000 -> 00:15:12.000]  No, we don't do emergency calls.
+[00:15:12.000 -> 00:15:17.000]  Except for, you know, our existing builders.
+[00:15:17.000 -> 00:15:20.000]  And I've got one property manager.
+[00:15:20.000 -> 00:15:25.000]  That sometimes they've got some, they've got gas stations that are running 24 seven.
+[00:15:25.000 -> 00:15:30.000]  So, sure, answer is no, but yes, for one particular company.
+[00:15:30.000 -> 00:15:31.000]  Okay.
+[00:15:31.000 -> 00:15:40.000]  So if you have that one particular company, if you can help me with the details of that company, what we can do is, you know, if a call.
+[00:15:40.000 -> 00:15:47.000]  If someone from that property calls for an emergency after hours, then you can patch it through to.
+[00:15:47.000 -> 00:15:48.000]  Oh, okay.
+[00:15:48.000 -> 00:15:50.000]  So you can actually select one number.
+[00:15:50.000 -> 00:15:52.000]  That's allowed to get patched through.
+[00:15:52.000 -> 00:16:00.000]  Yeah, but it's more, yeah, we can use that number or even if you give me the context of the property because you don't know who will be calling from that property.
+[00:16:00.000 -> 00:16:01.000]  Right.
+[00:16:01.000 -> 00:16:07.000]  So you can just give me the details of yes, the customer name address.
+[00:16:07.000 -> 00:16:10.000]  If you have that handy, you can drop that in the chat.
+[00:16:10.000 -> 00:16:11.000]  Yeah.
+[00:16:11.000 -> 00:16:12.000]  But even if, yeah.
+[00:16:12.000 -> 00:16:18.000]  So just the details, customer name, property name, their address, primary contact.
+[00:16:18.000 -> 00:16:22.000]  So right here in my phone, give me one moment.
+[00:16:22.000 -> 00:16:24.000]  Yep.
+[00:16:24.000 -> 00:16:32.000]  So, Shelley.
+[00:16:32.000 -> 00:16:35.000]  Okay.
+[00:16:35.000 -> 00:16:39.000]  So I'll put it in the chat.
+[00:16:39.000 -> 00:16:46.000]  It's weird. It's a property manager, but they also do a lot of pressure washing and landscaping. So the company is actually called.
+[00:16:46.000 -> 00:16:51.000]  GNM pressure washing, but their property management.
+[00:16:51.000 -> 00:16:56.000]  I think they can use.
+[00:16:56.000 -> 00:16:59.000]  Yeah, they probably could.
+[00:16:59.000 -> 00:17:09.000]  Yeah.
+[00:17:09.000 -> 00:17:25.000]  Yeah.
+[00:17:25.000 -> 00:17:29.000]  Did you say you need their email address as well?
+[00:17:29.000 -> 00:17:34.000]  Yeah. I mean, any any information that you already have so that when they call.
+[00:17:34.000 -> 00:17:39.000]  If they mention, hey, I'm Shelley, you know, this is the number.
+[00:17:39.000 -> 00:17:44.000]  Or you know, if someone else is calling as well and they say, hey, this is from.
+[00:17:44.000 -> 00:17:47.000]  Okay. From Gina and pressure wash.
+[00:17:47.000 -> 00:17:48.000]  Yeah.
+[00:17:48.000 -> 00:17:49.000]  Yeah.
+[00:17:49.000 -> 00:17:50.000]  Yeah.
+[00:17:50.000 -> 00:17:53.000]  Okay. How is this?
+[00:17:53.000 -> 00:17:57.000]  See if I can.
+[00:17:57.000 -> 00:18:00.000]  Coffee here.
+[00:18:00.000 -> 00:18:03.000]  Yeah.
+[00:18:03.000 -> 00:18:05.000]  So, just one question there.
+[00:18:05.000 -> 00:18:06.000]  Ben.
+[00:18:06.000 -> 00:18:10.000]  So GNM is the property management company.
+[00:18:10.000 -> 00:18:13.000]  But yes, the property.
+[00:18:13.000 -> 00:18:14.000]  Okay.
+[00:18:14.000 -> 00:18:21.000]  Is it a specific property under them for which they would call for emergencies or is it their facility itself?
+[00:18:21.000 -> 00:18:23.000]  No, it's properties that they manage.
+[00:18:23.000 -> 00:18:24.000]  So it's.
+[00:18:24.000 -> 00:18:25.000]  It's gas stations.
+[00:18:25.000 -> 00:18:26.000]  So we do.
+[00:18:26.000 -> 00:18:27.000]  We can work for them.
+[00:18:27.000 -> 00:18:28.000]  They manage.
+[00:18:28.000 -> 00:18:29.000]  They manage.
+[00:18:29.000 -> 00:18:31.000]  So when they call.
+[00:18:31.000 -> 00:18:35.000]  I think they'll be giving you the gas station details, right?
+[00:18:35.000 -> 00:18:36.000]  Yes.
+[00:18:36.000 -> 00:18:38.000]  Yeah. She'll, she'll normally.
+[00:18:38.000 -> 00:18:41.000]  She's I've had a couple of couple calls in the middle of the night.
+[00:18:41.000 -> 00:18:42.000]  And she'll usually message me or.
+[00:18:42.000 -> 00:18:44.000]  Yeah, she'll tell me the details.
+[00:18:44.000 -> 00:18:46.000]  And she'll send me text message as well.
+[00:18:46.000 -> 00:18:49.000]  So she generally will give all of that information.
+[00:18:49.000 -> 00:18:50.000]  Okay.
+[00:18:50.000 -> 00:18:51.000]  Yeah.
+[00:18:51.000 -> 00:18:53.000]  Because yeah, there's several.
+[00:18:53.000 -> 00:19:00.000]  There's several properties about 20 gas stations around the city that we work in.
+[00:19:00.000 -> 00:19:01.000]  Yeah.
+[00:19:01.000 -> 00:19:03.000]  You probably have to just let it know.
+[00:19:03.000 -> 00:19:04.000]  Hey, I'm trying this.
+[00:19:04.000 -> 00:19:06.000]  You know, answering service out.
+[00:19:06.000 -> 00:19:07.000]  So.
+[00:19:07.000 -> 00:19:10.000]  You can just call in and drop all the context and.
+[00:19:10.000 -> 00:19:11.000]  I'll.
+[00:19:11.000 -> 00:19:12.000]  Sure.
+[00:19:12.000 -> 00:19:13.000]  I'll be there.
+[00:19:13.000 -> 00:19:15.000]  The call will be patched through right to me.
+[00:19:15.000 -> 00:19:16.000]  Okay.
+[00:19:16.000 -> 00:19:17.000]  Perfect.
+[00:19:17.000 -> 00:19:18.000]  Cool.
+[00:19:18.000 -> 00:19:19.000]  So that.
+[00:19:19.000 -> 00:19:21.000]  Cover is the after us as well.
+[00:19:21.000 -> 00:19:24.000]  Because there's only one property or you know, one customer.
+[00:19:24.000 -> 00:19:25.000]  Yeah, there's.
+[00:19:25.000 -> 00:19:26.000]  Is really only the one customer.
+[00:19:26.000 -> 00:19:27.000]  Yeah.
+[00:19:27.000 -> 00:19:30.000]  For for everyone else, we'll just have it as.
+[00:19:30.000 -> 00:19:33.000]  You know, we'll get back to you next Wednesday.
+[00:19:33.000 -> 00:19:34.000]  And then.
+[00:19:34.000 -> 00:19:35.000]  Yeah.
+[00:19:35.000 -> 00:19:36.000]  The working hours are Monday to Friday.
+[00:19:36.000 -> 00:19:38.000]  Shall we take directly from the website?
+[00:19:38.000 -> 00:19:40.000]  I think it's Monday to Friday.
+[00:19:40.000 -> 00:19:41.000]  And then.
+[00:19:41.000 -> 00:19:42.000]  Yeah, Monday to Friday.
+[00:19:42.000 -> 00:19:45.000]  I think what the website says is eight to 430.
+[00:19:45.000 -> 00:19:46.000]  Yeah.
+[00:19:46.000 -> 00:19:47.000]  Basically.
+[00:19:47.000 -> 00:19:48.000]  Pretty much 835 is kind of what we work.
+[00:19:48.000 -> 00:19:49.000]  But.
+[00:19:49.000 -> 00:19:50.000]  Yeah.
+[00:19:50.000 -> 00:19:51.000]  Perfect.
+[00:19:51.000 -> 00:19:52.000]  We'll use that information.
+[00:19:52.000 -> 00:19:54.000]  Again, like I said, we're starting there.
+[00:19:54.000 -> 00:19:57.000]  But if we want to make any changes, we can always take that.
+[00:19:57.000 -> 00:19:58.000]  Okay.
+[00:19:58.000 -> 00:19:59.000]  Maria.
+[00:19:59.000 -> 00:20:00.000]  That was pretty much it.
+[00:20:00.000 -> 00:20:03.000]  Like that was pretty much all the information that I needed.
+[00:20:03.000 -> 00:20:05.000]  Because the rest of the information.
+[00:20:05.000 -> 00:20:07.000]  We're already using your website.
+[00:20:07.000 -> 00:20:09.000]  To have the agent trained on it.
+[00:20:09.000 -> 00:20:10.000]  So there's no.
+[00:20:10.000 -> 00:20:11.000]  Problems there.
+[00:20:11.000 -> 00:20:16.000]  But yeah, we should already help us complete the configuration and send the details over to
+[00:20:16.000 -> 00:20:17.000]  you.
+[00:20:17.000 -> 00:20:18.000]  This is the.
+[00:20:18.000 -> 00:20:23.000]  So I'll send a link to the dashboard where you can see all the calls and then number.
+[00:20:23.000 -> 00:20:28.000]  I'm purposefully not sharing the screen to show you the dashboard around.
+[00:20:28.000 -> 00:20:32.000]  But I don't want you to just log in try try your hand.
+[00:20:32.000 -> 00:20:33.000]  At the dashboard.
+[00:20:33.000 -> 00:20:34.000]  And then when we.
+[00:20:34.000 -> 00:20:37.000]  Probably we can schedule a time on Friday.
+[00:20:37.000 -> 00:20:41.000]  And then that's when you already have made some test calls.
+[00:20:41.000 -> 00:20:43.000]  All of them would be on the dashboard.
+[00:20:43.000 -> 00:20:45.000]  And I can just walk you through them.
+[00:20:45.000 -> 00:20:48.000]  How you can actually put the batch.
+[00:20:48.000 -> 00:20:50.000]  Put the dashboard to the best use.
+[00:20:50.000 -> 00:20:51.000]  Perfect.
+[00:20:51.000 -> 00:20:52.000]  Cool.
+[00:20:52.000 -> 00:20:54.000]  So.
+[00:20:54.000 -> 00:20:56.000]  For Friday.
+[00:20:56.000 -> 00:20:58.000]  Do you have a time in mind?
+[00:20:58.000 -> 00:21:00.000]  By any way, we can just walk you through them.
+[00:21:00.000 -> 00:21:02.000]  How you can actually put the batch.
+[00:21:02.000 -> 00:21:07.000]  And you have a time in mind by any way we can connect again.
+[00:21:07.000 -> 00:21:08.000]  Let me just.
+[00:21:08.000 -> 00:21:09.000]  Just make sure my schedule.
+[00:21:09.000 -> 00:21:12.000]  I've got nothing else going on on Friday.
+[00:21:12.000 -> 00:21:13.000]  Don't take the same time works.
+[00:21:13.000 -> 00:21:17.000]  If same time works, you can have it in the same time zone.
+[00:21:17.000 -> 00:21:19.000]  I did.
+[00:21:19.000 -> 00:21:24.000]  Oh, I think.
+[00:21:24.000 -> 00:21:25.000]  Where's that?
+[00:21:25.000 -> 00:21:30.000]  I think I've got something on Friday hang on a moment.
+[00:22:00.000 -> 00:22:03.000]  Yeah, noons not going to be good.
+[00:22:03.000 -> 00:22:04.000]  Okay.
+[00:22:04.000 -> 00:22:08.000]  So I've got a meeting already lunch meeting from noon till one on Friday.
+[00:22:08.000 -> 00:22:10.000]  So.
+[00:22:10.000 -> 00:22:13.000]  How much time do you think we need for the meeting on Friday?
+[00:22:13.000 -> 00:22:15.000]  Less than half an hour.
+[00:22:15.000 -> 00:22:16.000]  That's never okay.
+[00:22:16.000 -> 00:22:18.000]  Probably 15 to 20 minutes.
+[00:22:18.000 -> 00:22:22.000]  So what we'll essentially be doing is you would after receiving the details today.
+[00:22:22.000 -> 00:22:27.000]  You just you will try making some test calls and then see how the email is coming through.
+[00:22:27.000 -> 00:22:31.000]  How the SMS is coming through how the details pop up on the dashboard.
+[00:22:31.000 -> 00:22:37.000]  On Friday when we meet it's more of if you observe something that needs changes.
+[00:22:37.000 -> 00:22:41.000]  That's something that we will address on the call and then I'll just walk you around.
+[00:22:41.000 -> 00:22:45.000]  The dashboard is probably show you some.
+[00:22:45.000 -> 00:22:46.000]  Okay.
+[00:22:46.000 -> 00:22:47.000]  Nice feature.
+[00:22:47.000 -> 00:22:48.000]  Let's go.
+[00:22:48.000 -> 00:22:49.000]  Yeah.
+[00:22:49.000 -> 00:22:50.000]  Yeah.
+[00:22:50.000 -> 00:22:51.000]  Okay.
+[00:22:51.000 -> 00:22:52.000]  Let's do it in the afternoon.
+[00:22:52.000 -> 00:22:53.000]  I think that'd be a little better.
+[00:22:53.000 -> 00:22:55.000]  If you've got some time around two o'clock.
+[00:22:55.000 -> 00:22:56.000]  That's fine.
+[00:22:56.000 -> 00:23:01.000]  We can schedule it for two o'clock on Friday and then perfect.
+[00:23:01.000 -> 00:23:02.000]  Ideally.
+[00:23:02.000 -> 00:23:08.000]  So once after we meet on Friday, we can you know, have the setting already.
+[00:23:08.000 -> 00:23:10.000]  We can follow the main line.
+[00:23:10.000 -> 00:23:11.000]  We can have the big.
+[00:23:11.000 -> 00:23:12.000]  That's how it works.
+[00:23:12.000 -> 00:23:14.000]  It once you put it in front of the customer.
+[00:23:14.000 -> 00:23:19.000]  You see how you know they're receiving it and you already see a lot of.
+[00:23:19.000 -> 00:23:22.000]  I'm given back to yourself.
+[00:23:22.000 -> 00:23:23.000]  I'm not sure.
+[00:23:23.000 -> 00:23:24.000]  Okay.
+[00:23:24.000 -> 00:23:25.000]  Spam calls and.
+[00:23:25.000 -> 00:23:26.000]  Yeah.
+[00:23:26.000 -> 00:23:27.000]  So at.
+[00:23:27.000 -> 00:23:28.000]  Okay.
+[00:23:28.000 -> 00:23:32.000]  So once we go live, then it's going to answer the calls.
+[00:23:32.000 -> 00:23:33.000]  Oh, we can configure it.
+[00:23:33.000 -> 00:23:36.000]  So it answers the calls if I don't, right?
+[00:23:36.000 -> 00:23:37.000]  Yeah.
+[00:23:37.000 -> 00:23:39.000]  So that's a setting that we can just do.
+[00:23:39.000 -> 00:23:43.000]  Do you think the second number will be up by Friday and would you.
+[00:23:43.000 -> 00:23:44.000]  Yeah.
+[00:23:44.000 -> 00:23:45.000]  I think that's a possibility.
+[00:23:45.000 -> 00:23:46.000]  Yeah.
+[00:23:46.000 -> 00:23:51.000]  That'll be ideal where we can set it up in a way where we could forward all the calls from main line.
+[00:23:51.000 -> 00:23:53.000]  So we can set it up on to.
+[00:23:53.000 -> 00:23:58.000]  And then from there if someone wants to talk to you know you or someone.
+[00:23:58.000 -> 00:24:00.000]  They're like where I want to talk to someone.
+[00:24:00.000 -> 00:24:01.000]  Because you would have that.
+[00:24:01.000 -> 00:24:05.000]  You know, person, days of customers who will be like.
+[00:24:05.000 -> 00:24:06.000]  I don't want to go through this.
+[00:24:06.000 -> 00:24:07.000]  Just put me through.
+[00:24:07.000 -> 00:24:08.000]  Right.
+[00:24:08.000 -> 00:24:11.000]  We don't want to create a lot of friction there.
+[00:24:11.000 -> 00:24:13.000]  So we can just patch them through.
+[00:24:13.000 -> 00:24:16.000]  But we'll just get a quick purpose of.
+[00:24:16.000 -> 00:24:18.000]  You know why they're calling.
+[00:24:18.000 -> 00:24:21.000]  So in initial few days there'll be that calibration where.
+[00:24:21.000 -> 00:24:24.000]  You know, all the.
+[00:24:24.000 -> 00:24:26.000]  Along with all the.
+[00:24:26.000 -> 00:24:30.000]  Spam call, you know, one or two spam calls might be going through.
+[00:24:30.000 -> 00:24:33.000]  You know, the sales calls that are coming in, but.
+[00:24:33.000 -> 00:24:34.000]  We will.
+[00:24:34.000 -> 00:24:40.000]  It'll probably be the edge cases here and there were someone told something a little differently and then they.
+[00:24:40.000 -> 00:24:43.000]  They told it's a relative of yours and then they got through.
+[00:24:43.000 -> 00:24:44.000]  To.
+[00:24:44.000 -> 00:24:47.000]  You know, you know, we'll start off with.
+[00:24:47.000 -> 00:24:49.000]  You know, keeping the door.
+[00:24:49.000 -> 00:24:50.000]  Relatively closed.
+[00:24:50.000 -> 00:24:51.000]  We'll.
+[00:24:51.000 -> 00:24:52.000]  Okay.
+[00:24:52.000 -> 00:24:53.000]  Shut the door.
+[00:24:53.000 -> 00:24:55.000]  You know, as we go.
+[00:24:55.000 -> 00:24:56.000]  Yeah.
+[00:24:56.000 -> 00:24:57.000]  Sounds good.
+[00:24:57.000 -> 00:25:02.000]  We'll have the testing piece they can get off in the following conversations and should everything go well.
+[00:25:02.000 -> 00:25:05.000]  We can get things up and running.
+[00:25:05.000 -> 00:25:06.000]  That'd be great.
+[00:25:06.000 -> 00:25:07.000]  I'll like it.
+[00:25:07.000 -> 00:25:08.000]  Cool.
+[00:25:08.000 -> 00:25:09.000]  Cool.
+[00:25:09.000 -> 00:25:19.000]  Yeah, just watch out for my email there when I'll drop the details of the agent, the number.
+[00:25:19.000 -> 00:25:21.000]  Which you can die to talk to the agent.
+[00:25:21.000 -> 00:25:22.000]  Nothing is live yet.
+[00:25:22.000 -> 00:25:26.000]  So you can directly call that number, have a conversation, see how the agent responds.
+[00:25:26.000 -> 00:25:30.000]  And you see the post call workflow in that way as well.
+[00:25:30.000 -> 00:25:31.000]  Yeah.
+[00:25:31.000 -> 00:25:32.000]  Fantastic.
+[00:25:32.000 -> 00:25:34.000]  So that was all I had from my side.
+[00:25:34.000 -> 00:25:36.000]  Thank you so much for your time, Ben.
+[00:25:36.000 -> 00:25:38.000]  But yeah, over you, Barat.
+[00:25:38.000 -> 00:25:39.000]  Yeah.
+[00:25:39.000 -> 00:25:40.000]  Awesome.
+[00:25:40.000 -> 00:25:41.000]  Go.
+[00:25:41.000 -> 00:25:45.000]  I'll just I'll see you when just watch out my watch out for me.
+[00:25:45.000 -> 00:25:46.000]  Thank you.
+[00:25:46.000 -> 00:25:47.000]  Thanks.
+
+============================================================
+# ZOOM CHAT LOG (supplementary context)
+============================================================
+11:18:43	 From BP : info@benselectricsolutionsteam.com
+11:21:16	 From BP : G&M Pressure washing
+11:21:24	 From BP : Shelley Manley
+11:21:41	 From BP : 403-870-8494
+11:22:38	 From BP : gm_pressurewash@yahoo.ca

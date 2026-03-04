@@ -1,0 +1,9 @@
+{
+  "account_id": "ACC_BEN_S_ELECTRIC_SOLUTIONS",
+  "version": "v1",
+  "created_at": "2026-03-04T15:19:48.072521+00:00",
+  "files": [
+    "account_memo.json",
+    "agent_spec.json"
+  ]
+}

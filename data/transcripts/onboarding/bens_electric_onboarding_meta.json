@@ -1,0 +1,10 @@
+{
+  "source_audio": "C:\\Users\\vkohl\\OneDrive\\Documents\\Development\\Core\\Projects\\zentrades-project\\data\\transcripts\\onboarding\\audio1975518882.m4a",
+  "output_transcript": "data/transcripts/onboarding/bens_electric_onboarding.txt",
+  "model": "base",
+  "language": "en",
+  "segments_count": 444,
+  "duration_seconds": 1547.0,
+  "transcribed_at": "2026-03-04T14:31:22.005800+00:00",
+  "chat_log_included": true
+}

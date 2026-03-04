@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Audio/video recordings (confidential - do not publish)
+*.m4a
+*.mp4
+*.mp3
+*.wav
+*.webm
+data/transcripts/onboarding/recording.conf
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs (optional - can keep for review)
+# logs/
+
+# PyTorch / Whisper model cache
+*.pt
+*.bin

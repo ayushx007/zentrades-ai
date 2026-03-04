@@ -1,0 +1,40 @@
+{
+  "task_id": "TASK-ACC_BEN_S_ELECTRIC_SOLUTIONS-V1",
+  "title": "Configure Clara Agent for Ben's Electric Solutions (v1)",
+  "status": "pending_review",
+  "priority": "medium",
+  "assignee": "onboarding_team",
+  "account_id": "ACC_BEN_S_ELECTRIC_SOLUTIONS",
+  "company_name": "Ben's Electric Solutions",
+  "version": "v1",
+  "source_file": "data/transcripts/demo/bens_electric_solutions.txt",
+  "created_at": "2026-03-04T15:19:48.073768+00:00",
+  "checklist": [
+    {
+      "item": "Review extracted account memo",
+      "done": false
+    },
+    {
+      "item": "Verify services and routing rules",
+      "done": false
+    },
+    {
+      "item": "Review generated agent prompt",
+      "done": false
+    },
+    {
+      "item": "Test agent configuration in Retell",
+      "done": false
+    },
+    {
+      "item": "Send for client approval",
+      "done": false
+    }
+  ],
+  "unknowns": [
+    "Exact business days not confirmed",
+    "Exact business hours end time not confirmed",
+    "Call transfer timeout not specified",
+    "Call transfer failure message not defined"
+  ]
+}

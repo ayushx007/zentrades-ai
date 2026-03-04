@@ -1,0 +1,89 @@
+{
+  "account_id": "ACC_BEN_S_ELECTRIC_SOLUTIONS",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben Penoyer",
+  "contact_email": "Ben@Benselectricsolutionsteam.com",
+  "contact_phone": "403-975-1773",
+  "business_hours": {
+    "days": [],
+    "start": "8:00 AM",
+    "end": "",
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "17119 Sundown Road, Southeast Calgary, Alberta",
+  "services_supported": [
+    "Electrical",
+    "Outlet Replacement",
+    "Aluminum Wiring",
+    "Ev Charger",
+    "Hot Tub Electrical",
+    "Panel Change",
+    "Renovations",
+    "Troubleshooting",
+    "Service Calls",
+    "Custom Homes",
+    "Tenant Improvements",
+    "Fixture Replacement",
+    "Led Lighting",
+    "Inspection Scheduling",
+    "Plumbing",
+    "Generator"
+  ],
+  "services_not_supported": [
+    "Gemstone Lights",
+    "Pool Installation"
+  ],
+  "emergency_definition": [
+    "Power Outage",
+    "Gas Station Pumps",
+    "Sparks"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Owner (on-call)",
+    "escalation_order": [
+      "Handle emergencies for regular property managers/contractors only"
+    ],
+    "fallback": "Defer non-regular customers to other providers"
+  },
+  "non_emergency_routing_rules": {
+    "action": "Collect information and log to dashboard; Propose scheduling for next available slot",
+    "details": "Send email and text notifications to owner/designated team member"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "failure_message": ""
+  },
+  "integration_constraints": [
+    "Jobber integration is in process / coming soon - not yet available",
+    "Uses QuickBooks for accounting (invoicing through Jobber)"
+  ],
+  "after_hours_flow_summary": "After business hours:\n1. Clara answers with after-hours greeting\n2. Identifies caller intent\n3. Determines if call is an emergency\n4. IF EMERGENCY: Collect name, number, address immediately \u2192 attempt transfer to on-call person\n   - If transfer fails: apologize, assure quick follow-up\n6. IF NON-EMERGENCY: Collect details, confirm follow-up during next business day\n7. Log all details to dashboard, send notification\n8. Ask 'Is there anything else?'\n9. Close call",
+  "office_hours_flow_summary": "During business hours:\n1. Clara answers inbound calls with company greeting\n2. Identifies caller intent (service request, inquiry, existing customer)\n3. Collects caller name and phone number\n4. Gathers job details (type of work, location, urgency)\n5. Validates against supported services: Electrical, Outlet Replacement, Aluminum Wiring, Ev Charger, Hot Tub Electrical\n7. Proposes scheduling for site visit or service call\n8. Logs call details to dashboard, sends notification\n9. Transfers to owner/team member if requested or if call requires immediate attention\n10. Asks 'Is there anything else I can help with?'\n11. Closes call professionally",
+  "team_info": {
+    "total_employees": "",
+    "field_workers": [],
+    "office_staff": [
+      "Operations manager/estimator (planned)"
+    ],
+    "subcontractors": "Uses subcontractors for overflow work",
+    "notes": ""
+  },
+  "crm_system": "Jobber",
+  "plan_details": {
+    "monthly_price": "$249",
+    "included_minutes": 500
+  },
+  "pricing": {
+    "disclosure_policy": "Proactively mention pricing"
+  },
+  "after_hours_emergency_contacts": [],
+  "call_transfer_enabled": true,
+  "questions_or_unknowns": [
+    "Exact business days not confirmed",
+    "Exact business hours end time not confirmed",
+    "Call transfer timeout not specified",
+    "Call transfer failure message not defined"
+  ],
+  "notes": "Demo call - preliminary information only. Details to be confirmed during onboarding. | Company is currently a sole proprietorship, planning to incorporate. | Business is planning to grow this year. | Has previous experience with virtual assistant (person-based, not AI). | First time exploring AI solutions."
+}

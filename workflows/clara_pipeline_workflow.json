@@ -1,0 +1,204 @@
+{
+  "last_updated": "2026-03-04",
+  "id": "n8n-clara-pipeline-v1",
+  "name": "Clara AI - Demo & Onboarding Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "hours", "hoursInterval": 1 }]
+        }
+      },
+      "id": "trigger-node",
+      "name": "Check for New Transcripts",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "notes": "Trigger: checks for new transcript files at regular intervals. Can also be triggered manually or via webhook."
+    },
+    {
+      "parameters": {
+        "path": "={{$env.TRANSCRIPT_DIR || 'data/transcripts'}}",
+        "recursive": true,
+        "filter": "*.txt"
+      },
+      "id": "scan-files",
+      "name": "Scan Transcript Directory",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [400, 300],
+      "notes": "Scans both demo/ and onboarding/ subdirectories for .txt transcript files."
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.path}}",
+              "operation": "contains",
+              "value2": "/demo/"
+            }
+          ]
+        }
+      },
+      "id": "classify-type",
+      "name": "Classify: Demo or Onboarding",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [600, 300],
+      "notes": "Routes to Pipeline A (demo) or Pipeline B (onboarding) based on file path."
+    },
+    {
+      "parameters": {
+        "command": "cd {{$env.PROJECT_DIR}} && python scripts/pipeline.py demo \"{{$json.path}}\""
+      },
+      "id": "pipeline-a",
+      "name": "Pipeline A: Demo → v1",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [850, 200],
+      "notes": "Runs Pipeline A: extracts data from demo transcript, generates Account Memo (v1) and Retell Agent Spec (v1). Stores outputs in outputs/accounts/<account_id>/v1/."
+    },
+    {
+      "parameters": {
+        "command": "cd {{$env.PROJECT_DIR}} && python scripts/pipeline.py onboarding \"{{$json.path}}\" \"{{$json.account_id}}\""
+      },
+      "id": "pipeline-b",
+      "name": "Pipeline B: Onboarding → v2",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [850, 400],
+      "notes": "Runs Pipeline B: extracts onboarding updates, patches v1 memo, generates v2 Agent Spec, produces changelog. Requires account_id from Pipeline A."
+    },
+    {
+      "parameters": {
+        "functionCode": "const result = JSON.parse($input.first().json.stdout);\nreturn [{ json: result }];"
+      },
+      "id": "parse-result-a",
+      "name": "Parse Pipeline A Result",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1100, 200]
+    },
+    {
+      "parameters": {
+        "functionCode": "const result = JSON.parse($input.first().json.stdout);\nreturn [{ json: result }];"
+      },
+      "id": "parse-result-b",
+      "name": "Parse Pipeline B Result",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1100, 400]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.status}}",
+              "operation": "equals",
+              "value2": "success"
+            }
+          ]
+        }
+      },
+      "id": "check-success",
+      "name": "Check Success",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1300, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "notification",
+              "value": "Pipeline completed for {{$json.account_id}}. Status: {{$json.status}}. Outputs: {{$json.outputs}}"
+            }
+          ]
+        }
+      },
+      "id": "log-success",
+      "name": "Log Success",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [1500, 200],
+      "notes": "Logs successful pipeline run. In production, this could send an email/Slack notification or create an Asana task."
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "error_notification",
+              "value": "Pipeline FAILED for {{$json.input_file}}. Errors: {{$json.errors}}"
+            }
+          ]
+        }
+      },
+      "id": "log-failure",
+      "name": "Log Failure & Alert",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [1500, 400],
+      "notes": "Logs pipeline failure. In production, sends alert to engineering team."
+    }
+  ],
+  "connections": {
+    "Check for New Transcripts": {
+      "main": [
+        [{ "node": "Scan Transcript Directory", "type": "main", "index": 0 }]
+      ]
+    },
+    "Scan Transcript Directory": {
+      "main": [
+        [{ "node": "Classify: Demo or Onboarding", "type": "main", "index": 0 }]
+      ]
+    },
+    "Classify: Demo or Onboarding": {
+      "main": [
+        [{ "node": "Pipeline A: Demo → v1", "type": "main", "index": 0 }],
+        [{ "node": "Pipeline B: Onboarding → v2", "type": "main", "index": 0 }]
+      ]
+    },
+    "Pipeline A: Demo → v1": {
+      "main": [
+        [{ "node": "Parse Pipeline A Result", "type": "main", "index": 0 }]
+      ]
+    },
+    "Pipeline B: Onboarding → v2": {
+      "main": [
+        [{ "node": "Parse Pipeline B Result", "type": "main", "index": 0 }]
+      ]
+    },
+    "Parse Pipeline A Result": {
+      "main": [
+        [{ "node": "Check Success", "type": "main", "index": 0 }]
+      ]
+    },
+    "Parse Pipeline B Result": {
+      "main": [
+        [{ "node": "Check Success", "type": "main", "index": 0 }]
+      ]
+    },
+    "Check Success": {
+      "main": [
+        [{ "node": "Log Success", "type": "main", "index": 0 }],
+        [{ "node": "Log Failure & Alert", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "description": "Clara AI Pipeline - Processes demo and onboarding call transcripts to generate Retell AI agent configurations. Pipeline A handles demo calls (v1), Pipeline B handles onboarding updates (v2). Uses rule-based extraction (zero-cost, no paid LLM).",
+    "templateCredsSetupCompleted": true
+  },
+  "tags": [
+    { "name": "clara-ai" },
+    { "name": "automation" },
+    { "name": "retell" }
+  ]
+}

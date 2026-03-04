@@ -1,0 +1,5 @@
+# Clara AI Pipeline - Dependencies
+# Core pipeline (stdlib-only, no external deps required)
+# Whisper (optional, for audio transcription)
+openai-whisper>=20250625
+torch>=2.0

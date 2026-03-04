@@ -1,0 +1,19 @@
+2026-03-04 19:44:22 | INFO     | ============================================================
+2026-03-04 19:44:22 | INFO     | PIPELINE A: Demo Call → Preliminary Agent (v1)
+2026-03-04 19:44:22 | INFO     | Input: data/transcripts/demo/bens_electric_solutions.txt
+2026-03-04 19:44:22 | INFO     | ============================================================
+2026-03-04 19:44:22 | INFO     | Step 1: Ingesting transcript...
+2026-03-04 19:44:22 | INFO     |   Transcript loaded: 71981 characters
+2026-03-04 19:44:22 | INFO     | Step 2: Extracting structured data...
+2026-03-04 19:44:22 | INFO     |   Company: Ben's Electric Solutions
+2026-03-04 19:44:22 | INFO     |   Account ID: ACC_BEN_S_ELECTRIC_SOLUTIONS
+2026-03-04 19:44:22 | INFO     |   Services found: 16
+2026-03-04 19:44:22 | INFO     |   Unknowns flagged: 4
+2026-03-04 19:44:22 | INFO     | Step 3: Generating Retell Agent Draft Spec (v1)...
+2026-03-04 19:44:22 | INFO     |   Agent: Clara - Ben's Electric Solutions
+2026-03-04 19:44:22 | INFO     | Step 4: Storing v1 outputs...
+2026-03-04 19:44:22 | INFO     |   Saved to: C:\Users\vkohl\OneDrive\Documents\Development\Core\Projects\zentrades-project\outputs\accounts\ACC_BEN_S_ELECTRIC_SOLUTIONS\v1
+2026-03-04 19:44:22 | INFO     | Step 5: Creating task tracker item...
+2026-03-04 19:44:22 | INFO     |   Task created: TASK-ACC_BEN_S_ELECTRIC_SOLUTIONS-V1
+2026-03-04 19:44:22 | INFO     | Pipeline A completed successfully!
+2026-03-04 19:44:22 | INFO     |   Output directory: C:\Users\vkohl\OneDrive\Documents\Development\Core\Projects\zentrades-project\outputs\accounts\ACC_BEN_S_ELECTRIC_SOLUTIONS\v1

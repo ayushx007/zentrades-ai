@@ -1,0 +1,158 @@
+{
+  "account_id": "ACC_BEN_S_ELECTRIC_SOLUTIONS",
+  "generated_at": "2026-03-04T15:21:01.751930+00:00",
+  "changes": [
+    {
+      "field": "after_hours_emergency_contacts",
+      "change_type": "modified",
+      "old_value": [],
+      "new_value": [
+        {
+          "company": "G&M Pressure washing",
+          "contact_name": "Shelley Manley",
+          "phone": "403-870-8494",
+          "email": "gm_pressurewash@yahoo.ca",
+          "role": "After-hours emergency exception",
+          "scope": "Gas station emergencies (approx 20 properties)"
+        }
+      ],
+      "items_added": [
+        {
+          "company": "G&M Pressure washing",
+          "contact_name": "Shelley Manley",
+          "phone": "403-870-8494",
+          "email": "gm_pressurewash@yahoo.ca",
+          "role": "After-hours emergency exception",
+          "scope": "Gas station emergencies (approx 20 properties)"
+        }
+      ],
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "change_type": "modified",
+      "old_value": "After business hours:\n1. Clara answers with after-hours greeting\n2. Identifies caller intent\n3. Determines if call is an emergency\n4. IF EMERGENCY: Collect name, number, address immediately \u2192 attempt transfer to on-call person\n   - If transfer fails: apologize, assure quick follow-up\n6. IF NON-EMERGENCY: Collect details, confirm follow-up during next business day\n7. Log all details to dashboard, send notification\n8. Ask 'Is there anything else?'\n9. Close call",
+      "new_value": "After business hours:\n1. Clara answers with after-hours greeting\n2. Identifies caller intent\n3. Determines if call is an emergency\n4. EMERGENCY EXCEPTION: If caller is from G&M Pressure washing, patch through to owner immediately\n5. FOR OTHER EMERGENCIES: Collect details, notify owner by SMS/email. Inform caller of next-day follow-up.\n6. IF NON-EMERGENCY: Collect details, confirm follow-up during next business day\n7. Log all details to dashboard, send notification\n8. Ask 'Is there anything else?'\n9. Close call",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "business_hours.days",
+      "change_type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "items_added": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "business_hours.end",
+      "change_type": "modified",
+      "old_value": "",
+      "new_value": "4:30 PM",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "contact_email",
+      "change_type": "modified",
+      "old_value": "Ben@Benselectricsolutionsteam.com",
+      "new_value": "info@benselectricsolutionsteam.com",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "notes",
+      "change_type": "modified",
+      "old_value": "Demo call - preliminary information only. Details to be confirmed during onboarding. | Company is currently a sole proprietorship, planning to incorporate. | Business is planning to grow this year. | Has previous experience with virtual assistant (person-based, not AI). | First time exploring AI solutions.",
+      "new_value": "Onboarding call - confirmed and refined agent configuration. | Owner getting a separate personal number; business line will be primary for Clara. | Owner uses Android device. | Call forwarding setup discussed for inbound call routing to Clara. | Onboarding data applied.",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "change_type": "modified",
+      "old_value": "During business hours:\n1. Clara answers inbound calls with company greeting\n2. Identifies caller intent (service request, inquiry, existing customer)\n3. Collects caller name and phone number\n4. Gathers job details (type of work, location, urgency)\n5. Validates against supported services: Electrical, Outlet Replacement, Aluminum Wiring, Ev Charger, Hot Tub Electrical\n7. Proposes scheduling for site visit or service call\n8. Logs call details to dashboard, sends notification\n9. Transfers to owner/team member if requested or if call requires immediate attention\n10. Asks 'Is there anything else I can help with?'\n11. Closes call professionally",
+      "new_value": "During business hours:\n1. Clara answers inbound calls with company greeting\n2. Identifies caller intent (service request, inquiry, existing customer)\n3. Collects caller name and phone number\n4. Gathers job details (type of work, location, urgency)\n5. Validates against supported services: Service Calls\n6. Pricing: $115 call-out, $90/hr hourly (Mention pricing only when customer asks)\n7. Proposes scheduling for site visit or service call\n8. Logs call details to dashboard, sends notification\n9. Transfers to owner/team member if requested or if call requires immediate attention\n10. Asks 'Is there anything else I can help with?'\n11. Closes call professionally",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "plan_details.term_months",
+      "change_type": "added",
+      "old_value": null,
+      "new_value": 12,
+      "reason": "New field from onboarding"
+    },
+    {
+      "field": "pricing.disclosure_policy",
+      "change_type": "modified",
+      "old_value": "Proactively mention pricing",
+      "new_value": "Mention pricing only when customer asks",
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "pricing.half_hour_rate",
+      "change_type": "added",
+      "old_value": null,
+      "new_value": "$40",
+      "reason": "New field from onboarding"
+    },
+    {
+      "field": "pricing.hourly_rate",
+      "change_type": "added",
+      "old_value": null,
+      "new_value": "$90/hr",
+      "reason": "New field from onboarding"
+    },
+    {
+      "field": "pricing.service_call_fee",
+      "change_type": "added",
+      "old_value": null,
+      "new_value": "$115",
+      "reason": "New field from onboarding"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "change_type": "modified",
+      "old_value": [
+        "Exact business days not confirmed",
+        "Exact business hours end time not confirmed",
+        "Call transfer timeout not specified",
+        "Call transfer failure message not defined"
+      ],
+      "new_value": [
+        "Call transfer timeout not specified",
+        "Call transfer failure message not defined"
+      ],
+      "items_removed": [
+        "Exact business days not confirmed",
+        "Exact business hours end time not confirmed"
+      ],
+      "reason": "Updated from onboarding data"
+    },
+    {
+      "field": "services_not_supported",
+      "change_type": "modified",
+      "old_value": [
+        "Gemstone Lights",
+        "Pool Installation"
+      ],
+      "new_value": [
+        "Gemstone Lights",
+        "Pool Installation",
+        "Emergency Calls"
+      ],
+      "items_added": [
+        "Emergency Calls"
+      ],
+      "reason": "Updated from onboarding data"
+    }
+  ]
+}
